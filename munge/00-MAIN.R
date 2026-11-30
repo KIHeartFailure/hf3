@@ -14,7 +14,7 @@ metaesc <- read.xlsx("./data/meta-data/metavars.xlsx")
 
 # Version number
 
-version <- "006"
+version <- "007"
 
 dir.create(paste0("./data/clean-data/v", version))
 

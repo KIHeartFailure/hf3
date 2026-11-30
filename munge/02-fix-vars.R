@@ -2,7 +2,7 @@ escdata <- escdata %>%
   mutate(
     BASEDT = dmy(BASEDT),
     byear = factor(year(BASEDT)),
-    DMVTYPE = fct_rev(fct_recode(DMVTYPE, AHF = "Acute HF event requiring iv therapy or mechanical support", CHF = "Out-patient visit")),
+    DMVTYPE = fct_rev(fct_recode(DMVTYPE, DHF = "Acute HF event requiring iv therapy or mechanical support", CHF = "Out-patient visit")),
     DMPUA = fct_recode(DMPUA, "Significant primary valve disease" = "Significant Valve disease"),
     DCICCUTIME = if_else(DCICCU == 0, NA_real_, DCICCU),
     DCICCUYN = ynfac(if_else(DCICCU == 0, 0, 1)),
